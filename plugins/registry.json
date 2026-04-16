@@ -1,0 +1,9 @@
+{
+  "plugins": [
+    {
+      "id": "test-tool",
+      "title": "Test Tool",
+      "description": "Sample plugin: non-empty string check (framework smoke test)."
+    }
+  ]
+}

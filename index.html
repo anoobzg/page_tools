@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Page Tools</title>
+    <link rel="stylesheet" href="css/app.css" />
+  </head>
+  <body>
+    <div class="app">
+      <header class="app-header">
+        <h1 class="app-title">Page Tools</h1>
+        <p class="app-subtitle">Verification utilities loaded as plugins</p>
+      </header>
+      <div class="app-body">
+        <aside class="sidebar" aria-label="Tools">
+          <nav class="tool-nav">
+            <h2 class="tool-nav-heading">Tools</h2>
+            <ul id="tool-list" class="tool-list"></ul>
+          </nav>
+        </aside>
+        <main class="main">
+          <div id="tool-host" class="tool-host" tabindex="-1"></div>
+          <p id="tool-placeholder" class="tool-placeholder">
+            Select a tool from the list.
+          </p>
+        </main>
+      </div>
+    </div>
+    <script type="module" src="js/app.js"></script>
+  </body>
+</html>
